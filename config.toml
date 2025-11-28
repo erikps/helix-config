@@ -1,0 +1,11 @@
+theme="carbon"
+
+[keys.insert]
+"C-[" = "normal_mode"
+
+[editor]
+cursorline=true
+
+[editor.indent-guides]
+render=true
+character = "."
